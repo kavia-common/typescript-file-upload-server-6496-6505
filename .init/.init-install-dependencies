@@ -1,0 +1,4 @@
+{
+    "command": "npm install",
+    "working_directory": "/home/kavia/workspace/code-generation/typescript-file-upload-server-6496-6505/file_upload_frontend"
+}
